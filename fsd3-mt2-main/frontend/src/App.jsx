@@ -19,7 +19,7 @@ function App() {
           </Routes>
         </main>
         <footer className="footer">
-          <p>Name: ANKIT | Roll Number: 2500320100205</p>
+          <p>Name: ADITI | Roll Number: 2500320100073</p>
         </footer>
       </div>
     </BrowserRouter>
